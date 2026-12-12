@@ -105,29 +105,24 @@
   </div>
 </section>
 
-<!-- SHORT FEATURE VIDEOS -->
+<!-- PROMOTION VIDEO -->
 <section id="motion">
   <div class="section-head">
-    <span class="eyebrow">Short films</span>
+    <span class="eyebrow">Promotion</span>
     <h2>See it <em>in motion</em></h2>
-    <p>Three quick looks at the range. Tap a video to pause or play.</p>
   </div>
-  <div class="reels">
-    <figure class="reel">
-      <div class="vid"><video muted loop playsinline preload="metadata" poster="clip-set-poster.jpg"><source src="clip-set.mp4" type="video/mp4"></video>
-        <button class="pp" aria-label="Pause video">&#10074;&#10074;</button></div>
-      <figcaption><span class="label">Unbox</span><h3>The Ultrafresh Set</h3><p>All four products in one box, for &#8369;350.</p></figcaption>
-    </figure>
-    <figure class="reel">
-      <div class="vid"><video muted loop playsinline preload="metadata" poster="clip-care-poster.jpg"><source src="clip-care.mp4" type="video/mp4"></video>
-        <button class="pp" aria-label="Pause video">&#10074;&#10074;</button></div>
-      <figcaption><span class="label">Day &amp; night</span><h3>Care that fits your day</h3><p>Day cream, night cream, toner and soap working together.</p></figcaption>
-    </figure>
-    <figure class="reel">
-      <div class="vid"><video muted loop playsinline preload="metadata" poster="clip-glow-poster.jpg"><source src="clip-glow.mp4" type="video/mp4"></video>
-        <button class="pp" aria-label="Pause video">&#10074;&#10074;</button></div>
-      <figcaption><span class="label">The result</span><h3>Your fresh glow</h3><p>Smooth, rested-looking skin you can feel confident in.</p></figcaption>
-    </figure>
+  <div class="promo">
+    <div class="promo-vid" id="promoBox">
+      <div class="promo-frame"><video id="promoVideo" muted loop playsinline preload="metadata" poster="promotion-poster.jpg"><source src="promotion.mp4" type="video/mp4"></video></div>
+      <button class="pp" id="promoPlay" aria-label="Play video">&#9654;</button>
+      <button class="snd" id="promoSound" aria-label="Turn sound on">&#128263;</button>
+    </div>
+    <div class="promo-info">
+      <span class="label">What your skin truly needs</span>
+      <h3>Fresh skin, made simple</h3>
+      <p>Meet the Ultrafresh range: day and night cream, rejuvenating toner and soap, plus the complete set in one box. Watch the cream go on, feel how light it is, and see the smooth, fresh glow that follows.</p>
+      <a href="#collection" class="cta">Shop the collection &rarr;</a>
+    </div>
   </div>
 </section>
 
@@ -251,25 +246,27 @@
   const heroVideo = document.getElementById('heroVideo');
   if(reduce) heroVideo.pause();
 
-  const reels = document.querySelectorAll('.reel video');
-  function setIcon(v, playing){
-    const b = v.parentElement.querySelector('.pp');
-    b.innerHTML = playing ? '&#10074;&#10074;' : '&#9654;';
-    b.setAttribute('aria-label', playing ? 'Pause video' : 'Play video');
+  const promo = document.getElementById('promoVideo');
+  const playBtn = document.getElementById('promoPlay');
+  const soundBtn = document.getElementById('promoSound');
+  function showState(){
+    const playing = !promo.paused;
+    playBtn.innerHTML = playing ? '&#10074;&#10074;' : '&#9654;';
+    playBtn.setAttribute('aria-label', playing ? 'Pause video' : 'Play video');
   }
-  reels.forEach(v => {
-    setIcon(v, false);
-    v.parentElement.addEventListener('click', () => {
-      if(v.paused){ v.play(); setIcon(v, true); } else { v.pause(); setIcon(v, false); }
-    });
+  function toggle(){ if(promo.paused){ promo.play().catch(() => {}); } else { promo.pause(); } showState(); }
+  document.getElementById('promoBox').addEventListener('click', e => { if(e.target !== soundBtn) toggle(); });
+  soundBtn.addEventListener('click', () => {
+    promo.muted = !promo.muted;
+    soundBtn.innerHTML = promo.muted ? '&#128263;' : '&#128266;';
+    soundBtn.setAttribute('aria-label', promo.muted ? 'Turn sound on' : 'Turn sound off');
   });
+  showState();
   if('IntersectionObserver' in window){
-    const io = new IntersectionObserver(entries => entries.forEach(en => {
-      const v = en.target;
-      if(en.isIntersecting && !reduce){ v.play().then(() => setIcon(v, true)).catch(() => {}); }
-      else { v.pause(); setIcon(v, false); }
-    }), {threshold:.5});
-    reels.forEach(v => io.observe(v));
+    new IntersectionObserver(entries => entries.forEach(en => {
+      if(en.isIntersecting && !reduce){ promo.play().then(showState).catch(() => {}); }
+      else { promo.pause(); showState(); }
+    }), {threshold:.5}).observe(promo);
   }
 
   /* ---------- newsletter ---------- */
