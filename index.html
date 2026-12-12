@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rejucalle | Men's Rejuvenating Skincare</title>
+<link rel="icon" type="image/png" href="logo-r.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,300;0,500;1,300;1,500&family=DM+Sans:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- NAV + HAMBURGER MENU -->
+<nav>
+  <a href="#" class="logo"><img src="logo-r.png" alt="Rejucalle R logo"><span>Rejucalle</span></a>
+  <div class="nav-r">
+    <a class="cart-btn" href="#join">Stay in touch</a>
+    <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+<div class="menu" id="menu">
+  <a href="#collection">Collection</a>
+  <a href="#motion">In Motion</a>
+  <a href="#why">Why Us</a>
+  <a href="#routine">Ritual</a>
+  <a href="#join">Journal</a>
+  <small>Men's Rejuvenating Skincare</small>
+</div>
+
+<!-- HERO: background video + giant type + large hero image with hotspots -->
+<header class="hero">
+  <video class="bg-video" id="heroVideo" autoplay muted loop playsinline preload="auto" aria-hidden="true">
+    <source src="hero-bg.mp4" type="video/mp4">
+  </video>
+
+  <div class="hero-inner">
+    <img class="hero-logo" src="logo-r.png" alt="Rejucalle R logo">
+    <span class="tag">Men's Rejuvenating Skincare</span>
+    <h1><span>Fresh</span><span><em>glow,</em></span><span>made for men.</span></h1>
+    <p>Simple, effective skincare that refreshes and rejuvenates. Look rested, feel confident, glow every day.</p>
+    <div class="hero-actions">
+      <a href="#collection" class="cta">Discover the collection &rarr;</a>
+      <a href="#motion" class="cta ghost">Watch it in motion</a>
+    </div>
+  </div>
+
+  <div class="stage">
+    <div class="stage-frame">
+      <div class="stage-img">
+        <img src="rejucalle-banner.jpg" alt="Rejucalle Ultrafresh skincare set with a man touching his glowing face">
+
+        <button class="hot l" style="--x:13.2%;--y:71%" aria-label="Day and night cream"><span>+</span>
+          <span class="tip"><b>Day &amp; Night Cream</b>&#8369;80 each. Daily moisture that keeps skin soft, fresh and comfortable.</span></button>
+        <button class="hot l" style="--x:21%;--y:58%" aria-label="Rejuvenating toner"><span>+</span>
+          <span class="tip"><b>Rejuvenating Toner</b>&#8369;120. Brightens and clarifies for a cleaner, fresher look.</span></button>
+        <button class="hot" style="--x:37.5%;--y:63%" aria-label="Ultrafresh gift set"><span>+</span>
+          <span class="tip"><b>Ultrafresh Set</b>All four products in one box for &#8369;350.</span></button>
+        <button class="hot" style="--x:31.5%;--y:80%" aria-label="Rejuvenating soap"><span>+</span>
+          <span class="tip"><b>Rejuvenating Soap</b>&#8369;100. A fresh daily cleanse with a foamy, clean feel.</span></button>
+      </div>
+    </div>
+    <p class="hint">Tap the dots to explore the range</p>
+  </div>
+</header>
+
+<!-- BIG TYPE MARQUEE -->
+<div class="marquee-wrap"><div class="marquee" aria-hidden="true">
+  <div class="track">
+    <span>Fresh Glow</span><i>&#10022;</i><span class="o">Rejuvenate</span><i>&#10022;</i><span>Ultrafresh</span><i>&#10022;</i><span class="o">Made for men</span><i>&#10022;</i>
+    <span>Fresh Glow</span><i>&#10022;</i><span class="o">Rejuvenate</span><i>&#10022;</i><span>Ultrafresh</span><i>&#10022;</i><span class="o">Made for men</span><i>&#10022;</i>
+  </div>
+</div></div>
+
+<!-- COLLECTION: expandable cards -->
+<section id="collection">
+  <div class="section-head">
+    <span class="eyebrow">The range</span>
+    <h2>Meet the <em>collection</em></h2>
+    <p>Four essentials for a fresh, rejuvenated look. Tap a card to open the details.</p>
+  </div>
+  <div class="grid" id="grid"></div>
+
+  <div class="bundle">
+    <div class="bundle-info">
+      <span class="label">Complete set</span>
+      <h3>The Ultrafresh Set</h3>
+      <p>All four essentials together in one box, for a complete fresh-glow routine.</p>
+      <ul>
+        <li><span>Ultrafresh Day Cream</span><b>&#8369;80</b></li>
+        <li><span>Ultrafresh Night Cream</span><b>&#8369;80</b></li>
+        <li><span>Ultrafresh Rejuvenating Toner</span><b>&#8369;120</b></li>
+        <li><span>Ultrafresh Rejuvenating Soap</span><b>&#8369;100</b></li>
+      </ul>
+    </div>
+    <div class="bundle-img"><div class="pic-set" role="img" aria-label="Rejucalle Ultrafresh Set box" style="background-image:url('3.png');background-size:143.55% 102.81%;background-position:71.24% 100%;aspect-ratio:535/498"></div></div>
+    <div class="bundle-price">
+      <small>Whole set</small>
+      <strong>&#8369;350</strong>
+      <s>&#8369;380 if bought separately</s>
+      <em>Save &#8369;30</em>
+    </div>
+  </div>
+</section>
+
+<!-- SHORT FEATURE VIDEOS -->
+<section id="motion">
+  <div class="section-head">
+    <span class="eyebrow">Short films</span>
+    <h2>See it <em>in motion</em></h2>
+    <p>Three quick looks at the range. Tap a video to pause or play.</p>
+  </div>
+  <div class="reels">
+    <figure class="reel">
+      <div class="vid"><video muted loop playsinline preload="metadata" poster="clip-set-poster.jpg"><source src="clip-set.mp4" type="video/mp4"></video>
+        <button class="pp" aria-label="Pause video">&#10074;&#10074;</button></div>
+      <figcaption><span class="label">Unbox</span><h3>The Ultrafresh Set</h3><p>All four products in one box, for &#8369;350.</p></figcaption>
+    </figure>
+    <figure class="reel">
+      <div class="vid"><video muted loop playsinline preload="metadata" poster="clip-care-poster.jpg"><source src="clip-care.mp4" type="video/mp4"></video>
+        <button class="pp" aria-label="Pause video">&#10074;&#10074;</button></div>
+      <figcaption><span class="label">Day &amp; night</span><h3>Care that fits your day</h3><p>Day cream, night cream, toner and soap working together.</p></figcaption>
+    </figure>
+    <figure class="reel">
+      <div class="vid"><video muted loop playsinline preload="metadata" poster="clip-glow-poster.jpg"><source src="clip-glow.mp4" type="video/mp4"></video>
+        <button class="pp" aria-label="Pause video">&#10074;&#10074;</button></div>
+      <figcaption><span class="label">The result</span><h3>Your fresh glow</h3><p>Smooth, rested-looking skin you can feel confident in.</p></figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- WHY: cards -->
+<section id="why">
+  <div class="section-head">
+    <span class="eyebrow">Why Rejucalle</span>
+    <h2>Skincare that keeps it <em>simple</em></h2>
+  </div>
+  <div class="values">
+    <div class="value"><span>&#10022;</span><h3>Fresh glow</h3><p>Formulas designed to refresh tired-looking skin.</p></div>
+    <div class="value"><span>&#9825;</span><h3>Made for men</h3><p>Built around the needs of men's skin.</p></div>
+    <div class="value"><span>&#10047;</span><h3>Simply minimal</h3><p>A short routine you will actually stick to.</p></div>
+    <div class="value"><span>&#9788;</span><h3>Rejuvenating</h3><p>Care that helps skin look renewed and rested.</p></div>
+  </div>
+</section>
+
+<!-- RITUAL -->
+<section id="routine">
+  <div class="section-head">
+    <span class="eyebrow">Your routine</span>
+    <h2>Three minutes, <em>twice a day</em></h2>
+  </div>
+  <div class="steps">
+    <div class="step"><b>1</b><h3>Cleanse</h3><p>Lather up with the Rejuvenating Soap to wash away the day.</p></div>
+    <div class="step"><b>2</b><h3>Tone</h3><p>Brighten and clarify with the Rejuvenating Toner.</p></div>
+    <div class="step"><b>3</b><h3>Moisturize</h3><p>Day Cream in the morning, Night Cream before bed.</p></div>
+  </div>
+</section>
+
+<!-- NEWSLETTER -->
+<section id="join">
+  <div class="news">
+    <h2>Join the Rejucalle <em>Journal</em></h2>
+    <p>Skincare tips, new launches and fresh inspiration, straight to your inbox.</p>
+    <form id="form">
+      <input type="email" placeholder="you@email.com" required>
+      <button>Subscribe</button>
+    </form>
+  </div>
+</section>
+
+<footer>&copy; 2026 Rejucalle. Men's Rejuvenating Skincare.</footer>
+<div id="toast"></div>
+
+<script>
+  /* ---------- hamburger menu ---------- */
+  const burger = document.getElementById('burger');
+  function setMenu(open){
+    document.body.classList.toggle('menu-open', open);
+    burger.setAttribute('aria-expanded', open);
+    burger.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+  }
+  burger.addEventListener('click', () => setMenu(!document.body.classList.contains('menu-open')));
+  document.querySelectorAll('#menu a').forEach(a => a.addEventListener('click', () => setMenu(false)));
+  document.addEventListener('keydown', e => { if(e.key === 'Escape') setMenu(false); });
+
+  /* ---------- product cards ---------- */
+  const products = [
+    {n:"Ultrafresh Day Cream", d:"A light daily cream that keeps skin soft and fresh.", t:"Moisturize &middot; Day", p:80,
+      img:"1.png", c:[285,210,295,130], g:["#ffe8ee","#f08aa6"],
+      b:["Lightweight, non-greasy feel","Keeps skin moisturized through the day","Leaves a fresh, smooth finish"], u:"Apply to clean skin each morning, after toner."},
+    {n:"Ultrafresh Night Cream", d:"A nourishing cream for a rested look by morning.", t:"Moisturize &middot; Night", p:80,
+      img:"1.png", c:[285,21,295,201], g:["#ffdce6","#e0607e"],
+      b:["Comforting overnight care","Helps skin look rested and renewed","Soft, smooth skin in the morning"], u:"Smooth over clean skin at night as the last step."},
+    {n:"Ultrafresh Rejuvenating Toner", d:"A rejuvenating toner that brightens and clarifies.", t:"Tone", p:120,
+      img:"4.png", c:[290,19,161,493], g:["#fff","#f7c6d4"],
+      b:["Brightens and clarifies","Refreshes skin after cleansing","Prepares skin for your cream"], u:"Apply with a cotton pad or clean palms after cleansing."},
+    {n:"Ultrafresh Rejuvenating Soap", d:"A rejuvenating soap for a fresh, clean start.", t:"Cleanse", p:100,
+      img:"2.png", c:[102,82,565,353], g:["#ffd9e3","#f9a8c0"],
+      b:["Rich, foamy lather","Leaves skin feeling clean and fresh","Easy daily cleanse"], u:"Lather with water, massage onto face and body, then rinse well."}
+  ];
+
+  /* crop a [x,y,w,h] region out of a 768x512 image so the product fills its box */
+  const SRC_W = 768, SRC_H = 512;
+  function cropStyle(img, [x, y, w, h]){
+    const px = SRC_W - w ? x / (SRC_W - w) * 100 : 0;
+    const py = SRC_H - h ? y / (SRC_H - h) * 100 : 0;
+    return `background-image:url('${img}');background-size:${SRC_W / w * 100}% ${SRC_H / h * 100}%;` +
+           `background-position:${px}% ${py}%;aspect-ratio:${w}/${h};--ar:${(w / h).toFixed(4)}`;
+  }
+
+  const grid = document.getElementById('grid');
+  grid.innerHTML = products.map(x => `
+    <article class="card">
+      <div class="thumb" style="background:linear-gradient(180deg,#fff,${x.g[0]})">
+        <div class="pic" role="img" aria-label="${x.n}" style="${cropStyle(x.img, x.c)}"></div>
+      </div>
+      <span class="label">${x.t}</span>
+      <h3>${x.n}</h3>
+      <p class="desc">${x.d}</p>
+      <div class="price"><b>&#8369;${x.p}</b></div>
+      <button class="more" aria-expanded="false">Details <i>+</i></button>
+      <div class="panel"><div>
+        <h4>Benefits</h4>
+        <ul>${x.b.map(i => `<li>${i}</li>`).join('')}</ul>
+        <h4>How to use</h4>
+        <p>${x.u}</p>
+      </div></div>
+    </article>`).join('');
+
+  grid.addEventListener('click', e => {
+    const btn = e.target.closest('.more'); if(!btn) return;
+    const card = btn.closest('.card');
+    const open = card.classList.toggle('open');
+    btn.setAttribute('aria-expanded', open);
+  });
+
+  /* ---------- hero hotspots (tap to open on touch) ---------- */
+  const hots = document.querySelectorAll('.hot');
+  hots.forEach(h => h.addEventListener('click', e => {
+    e.stopPropagation();
+    const was = h.classList.contains('open');
+    hots.forEach(x => x.classList.remove('open'));
+    if(!was) h.classList.add('open');
+  }));
+  document.addEventListener('click', () => hots.forEach(x => x.classList.remove('open')));
+
+  /* ---------- videos ---------- */
+  const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const heroVideo = document.getElementById('heroVideo');
+  if(reduce) heroVideo.pause();
+
+  const reels = document.querySelectorAll('.reel video');
+  function setIcon(v, playing){
+    const b = v.parentElement.querySelector('.pp');
+    b.innerHTML = playing ? '&#10074;&#10074;' : '&#9654;';
+    b.setAttribute('aria-label', playing ? 'Pause video' : 'Play video');
+  }
+  reels.forEach(v => {
+    setIcon(v, false);
+    v.parentElement.addEventListener('click', () => {
+      if(v.paused){ v.play(); setIcon(v, true); } else { v.pause(); setIcon(v, false); }
+    });
+  });
+  if('IntersectionObserver' in window){
+    const io = new IntersectionObserver(entries => entries.forEach(en => {
+      const v = en.target;
+      if(en.isIntersecting && !reduce){ v.play().then(() => setIcon(v, true)).catch(() => {}); }
+      else { v.pause(); setIcon(v, false); }
+    }), {threshold:.5});
+    reels.forEach(v => io.observe(v));
+  }
+
+  /* ---------- newsletter ---------- */
+  const toast = document.getElementById('toast');
+  document.getElementById('form').addEventListener('submit', e => {
+    e.preventDefault(); e.target.reset();
+    toast.textContent = 'Welcome to the journal!'; toast.classList.add('show');
+    setTimeout(() => toast.classList.remove('show'), 2000);
+  });
+</script>
+</body>
+</html>
